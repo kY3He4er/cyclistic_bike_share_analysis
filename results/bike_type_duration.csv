@@ -1,0 +1,5 @@
+member_casual,rideable_type,total_trips,median_duration_minutes,pct_1h_plus
+casual,classic_bike,661905,16.39,10.34
+casual,electric_bike,1437446,9.62,2.13
+member,classic_bike,1284147,9.28,0.83
+member,electric_bike,2463186,8.27,0.62

@@ -1,0 +1,39 @@
+# Python / venv
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Raw source data — too large for a portfolio repo (~1.1 GB across 12 files).
+# Link the Divvy data source in README instead of committing these.
+raw_data/
+
+# Local DB connection files, if any get added later
+*.pgpass
+.env
+
+# Private working notes — not meant for the published repo
+CLAUDE.md
+cyclistic_codex_handoff*.md
+
+# Local databases and original large exports
+*.sql.gz
+*.dump
+*.backup
+*.tar.gz
+dataset/
+*.sqlite
+
+# Personal scratch notes and editor artifacts
+*handoff*.md
+CLAUDE.md
