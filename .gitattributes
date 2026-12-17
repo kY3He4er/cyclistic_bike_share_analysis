@@ -1,0 +1,6 @@
+# Keep GitHub's language bar honest: the project is a SQL case study,
+# but Linguist classifies *.sql as "data" (excluded from stats by default)
+# and the reference notebook's embedded chart images otherwise dominate
+# the byte count, so the repo shows up as "Jupyter Notebook" only.
+python_version/* linguist-vendored
+*.sql linguist-detectable
