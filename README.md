@@ -1,6 +1,8 @@
 # Cyclistic Bike-Share Analysis
 
-**Google Data Analytics Professional Certificate — Cyclistic capstone case study.** 
+**Google Data Analitics Professional Certificate — Cyclistic capstone case study.** 
+
+**Analysis of 5.85M Chicago bike-share trips using PostgreSQL and Python. Data quality, customer segmentation and marketing recommendations.**
 
 Cyclistic is a fictional company in the case-study scenario; the analysis uses real Chicago Divvy trip records.
 
